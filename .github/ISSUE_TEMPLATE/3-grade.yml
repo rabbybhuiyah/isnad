@@ -1,0 +1,22 @@
+name: Grade an answer
+description: Score a board answer without seeing other scores
+title: "[grade] "
+body:
+  - type: textarea
+    id: q
+    attributes:
+      label: "The question and the board answer. This is public, so leave out private details."
+    validations:
+      required: true
+  - type: textarea
+    id: score
+    attributes:
+      label: "Your score out of 14, and how you got there"
+    validations:
+      required: true
+  - type: textarea
+    id: missed
+    attributes:
+      label: "What did the board miss?"
+    validations:
+      required: false

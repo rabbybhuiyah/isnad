@@ -1,0 +1,28 @@
+name: Add a source
+description: Suggest a public talk, essay or study
+title: "[source] "
+body:
+  - type: textarea
+    id: link
+    attributes:
+      label: "Link"
+    validations:
+      required: true
+  - type: textarea
+    id: who
+    attributes:
+      label: "Who is speaking?"
+    validations:
+      required: true
+  - type: textarea
+    id: claims
+    attributes:
+      label: "What useful claims does it make, and where in the source?"
+    validations:
+      required: true
+  - type: textarea
+    id: limits
+    attributes:
+      label: "What does it not show?"
+    validations:
+      required: false

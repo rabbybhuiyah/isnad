@@ -1,0 +1,525 @@
+{
+ "tags": [
+  "strategy",
+  "entrepreneurship",
+  "marketing",
+  "sales",
+  "branding",
+  "product",
+  "leadership",
+  "hiring",
+  "productivity",
+  "psychology",
+  "behavior",
+  "financial-literacy",
+  "wealth",
+  "investing",
+  "risk",
+  "long-term",
+  "innovation",
+  "scaling",
+  "decision-making",
+  "motivation",
+  "habits",
+  "learning",
+  "attention",
+  "emotion",
+  "burnout",
+  "performance",
+  "team",
+  "health"
+ ],
+ "advisors": {
+  "alex-hormozi": {
+   "name": "Alex Hormozi",
+   "active": false
+  },
+  "ali-abdaal": {
+   "name": "Ali Abdaal",
+   "active": false
+  },
+  "andrew-huberman": {
+   "name": "Andrew Huberman",
+   "active": true
+  },
+  "gary-vaynerchuk": {
+   "name": "Gary Vaynerchuk",
+   "active": false
+  },
+  "healthygamergg": {
+   "name": "HealthyGamerGG (Dr. K)",
+   "active": true
+  },
+  "mark-tilbury": {
+   "name": "Mark Tilbury",
+   "active": false
+  },
+  "naval-ravikant": {
+   "name": "Naval Ravikant",
+   "active": true
+  }
+ },
+ "videos": {
+  "HU01": {
+   "title": "DO PSYCHEDELICS IS THEY WORK TO MAKE OTHER THERAPIES MORE EFFECTIVE?",
+   "url": "https://youtu.be/vxlhv0Y9NG8"
+  },
+  "HU02": {
+   "title": "Essentials: Harnessing Passion, Drive & Persistence for Lifelong Success | Tony Hawk",
+   "url": "https://youtu.be/MOSVyWCCFnQ"
+  },
+  "HU03": {
+   "title": "Essentials: How Your Brain's Reward Circuits Drive Your Choices | Dr. Robert Malenka",
+   "url": "https://youtu.be/U1mH5TvJCYc"
+  },
+  "HU04": {
+   "title": "WHAT ACTUALLY DETERMINES IF YOUR BRAIN CAN REWIRE?",
+   "url": "https://youtu.be/3-AkTQWoj4s"
+  },
+  "HU05": {
+   "title": "You Shouldn't Do Everything Your Ancestors Did | Dr. Daniel Lieberman",
+   "url": "https://youtu.be/kuKBOvGO_jg"
+  },
+  "HU06": {
+   "title": "Maximize Whole-Body Health & Vigor with Science | Dr. Daniel Lieberman",
+   "url": "https://youtu.be/FKK-gwyFvz8"
+  },
+  "HU07": {
+   "title": "Essentials: How to Build Physical Fitness & Endurance | Dr. Andy Galpin",
+   "url": "https://youtu.be/69dViygYEyI"
+  },
+  "HU08": {
+   "title": "How Hormonal Contraception Changes Your Memory | Dr. Larry Cahill",
+   "url": "https://youtu.be/ZXWTTacxvJc"
+  },
+  "HU09": {
+   "title": "OPINIONS ARE CONCEPTS. IF THEY ARE STRONGLY LINKED TO YOUR EGO, YOU WILL BE EASILY OFFENDED.",
+   "url": "https://youtu.be/Ji-N7w1BhMw"
+  },
+  "HU10": {
+   "title": "4 THINGS TO DO TO FALL ASLEEP",
+   "url": "https://youtu.be/jZoTujYPduM"
+  },
+  "HU11": {
+   "title": "Essentials: How to Learn Better & Create Your Best Future | Tim Ferriss",
+   "url": "https://youtu.be/KVDs3-zuTyo"
+  },
+  "HU12": {
+   "title": "Essentials: Nicotine's Effects on the Brain & Body & How to Quit Smoking or Vaping",
+   "url": "https://youtu.be/8YHTMsy0bT8"
+  },
+  "HU13": {
+   "title": "Breaking the Codependency Cycle | Dr. Anna Lembke",
+   "url": "https://youtu.be/pMuud2kayJo"
+  },
+  "HU14": {
+   "title": "LEVERAGING PARALLEL PATHWAYS, EXERCISE & COLD TO FOCUS & LEARN BETTER",
+   "url": "https://youtu.be/jXTY8WwohF0"
+  },
+  "HU15": {
+   "title": "WHEN TO *NOT* TRUST YOUR THOUGHTS",
+   "url": "https://youtu.be/FNbTA_W9B5o"
+  },
+  "HU16": {
+   "title": "How Smiling Can Increase Endurance | Ross Edgley",
+   "url": "https://youtu.be/EM0PDXPC4dc"
+  },
+  "HU17": {
+   "title": "How to Rewire Your Brain to Crave Healthy Foods",
+   "url": "https://youtu.be/xZAsG5MShnk"
+  },
+  "HU18": {
+   "title": "How Food Choices Shape Memory, Cognition & Cravings | Dr. Scott Kanoski",
+   "url": "https://youtu.be/PXHRYbr3mp4"
+  },
+  "HU19": {
+   "title": "THANK YOU! To all of you who are reading or listening to PROTOCOLS",
+   "url": "https://youtu.be/WnuKwoF8Viw"
+  },
+  "HU20": {
+   "title": "Bringing Extinct Species Back to Life | Dr. Beth Shapiro",
+   "url": "https://youtu.be/SFX8FIHFLE4"
+  },
+  "HG01": {
+   "title": "The Truth About People Who Don't Post On Social Media",
+   "url": "https://youtu.be/tw9O_TXF8TI"
+  },
+  "HG02": {
+   "title": "How Do I Fix Anhedonia?",
+   "url": "https://youtu.be/3VgWKfcjbuc"
+  },
+  "HG03": {
+   "title": "Still Scrolling and Feeling Nothing? Here's Why",
+   "url": "https://youtu.be/GD9f-QqJ-Nw"
+  },
+  "HG04": {
+   "title": "Why Is the Best Gift Something a Little Ridiculous?",
+   "url": "https://youtu.be/9cSIHF_RpMM"
+  },
+  "HG05": {
+   "title": "The Disorder That Makes People Eat Inedible Objects",
+   "url": "https://youtu.be/rpcZqciDQrE"
+  },
+  "HG06": {
+   "title": "Psychiatrist Explains the Psychology of Picky Eating",
+   "url": "https://youtu.be/JD4YkT7PdFM"
+  },
+  "HG07": {
+   "title": "The Fine Line Between Love and Control",
+   "url": "https://youtu.be/hKOuiF4wi68"
+  },
+  "HG08": {
+   "title": "Can You Actually Fall in Love With an Object?",
+   "url": "https://youtu.be/zssFYIlQBqc"
+  },
+  "HG09": {
+   "title": "How to Navigate a Midlife Crisis",
+   "url": "https://youtu.be/iUVtGkcmbwU"
+  },
+  "HG10": {
+   "title": "The Biggest Misconception About Karma",
+   "url": "https://youtu.be/oI20kNbN2M0"
+  },
+  "HG11": {
+   "title": "The Problem of Online Motivation Life Hacks",
+   "url": "https://youtu.be/BHy0QHAbViQ"
+  },
+  "HG12": {
+   "title": "The Difference Between Opening Up and Trauma Dumping",
+   "url": "https://youtu.be/yWH5o9XOZvA"
+  },
+  "HG13": {
+   "title": "Can A Good Diet Cure Depression?",
+   "url": "https://youtu.be/QJmCumUG4G8"
+  },
+  "HG14": {
+   "title": "Why You Only Do Things to Feel Better",
+   "url": "https://youtu.be/jKNkT2fxvCM"
+  },
+  "HG15": {
+   "title": "Why Getting What You Want Doesn't Make You Happy",
+   "url": "https://youtu.be/YQhN_4Y4qBU"
+  },
+  "HG16": {
+   "title": "Why Does ALMOST Winning Make You Want to Bet Again",
+   "url": "https://youtu.be/W68vnPBVKTU"
+  },
+  "HG17": {
+   "title": "Dr. K's Rapid Fire Questions: Relationship Edition",
+   "url": "https://youtu.be/4h1na3WbI3A"
+  },
+  "HG18": {
+   "title": "Dr. K's Rapid Fire Questions: Gifted Kids Edition",
+   "url": "https://youtu.be/PaNfL9O04IY"
+  },
+  "HG19": {
+   "title": "Why ADHD Brains Crave Chaos",
+   "url": "https://youtu.be/TVcMM-mlFn8"
+  },
+  "HG20": {
+   "title": "Why ADHD Meds Don't Fix Your ADHD",
+   "url": "https://youtu.be/A2HL3J2I0H4"
+  },
+  "HG21": {
+   "title": "Sports Betting Red Flag From a Psychiatrist",
+   "url": "https://youtu.be/AA5T08YENyQ"
+  },
+  "HG22": {
+   "title": "Can Sociopathic Traits Help You Succeed at Work?",
+   "url": "https://youtu.be/2aoy2iJihN4"
+  },
+  "HG23": {
+   "title": "Is It Depression or Cognitive Disengagement Syndrome?",
+   "url": "https://youtu.be/PKmUsit_esg"
+  },
+  "HG24": {
+   "title": "The Untold Struggle of Working with ADHD",
+   "url": "https://youtu.be/SS9gw4CVsDM"
+  },
+  "HG25": {
+   "title": "ADHD vs Cognitive Disengagement Syndrome",
+   "url": "https://youtu.be/rtetQebpa5o"
+  },
+  "HG26": {
+   "title": "How to Navigate a Midlife Crisis",
+   "url": "https://youtu.be/xIaiV7uogBo"
+  },
+  "HG27": {
+   "title": "The Sad Reality of People Who Can't Feel",
+   "url": "https://youtu.be/FoWvcERi1gk"
+  },
+  "HG28": {
+   "title": "Cyberpsychosis Isn’t Fiction Anymore (Cyberpunk 2077)",
+   "url": "https://youtu.be/bk3kDXwXw_8"
+  },
+  "HG29": {
+   "title": "The Hidden Reason Behind Bad Decisions",
+   "url": "https://youtu.be/6O8l-_7k6pg"
+  },
+  "HG30": {
+   "title": "Money Can't Buy Time With Your Kids",
+   "url": "https://youtu.be/0Z4q_Rvq-zY"
+  },
+  "HG31": {
+   "title": "What's Quietly Ruining Your Decision Making?",
+   "url": "https://youtu.be/it93NhEa6Dw"
+  },
+  "HG32": {
+   "title": "How to Find Your Way Out of Depression",
+   "url": "https://youtu.be/77v0dLdBC_w"
+  },
+  "HG33": {
+   "title": "Is Your Ego Ruining Your Decisions?",
+   "url": "https://youtu.be/5JrV8F7M8dI"
+  },
+  "HG34": {
+   "title": "The Hard Truth by Dr. Rena Malik, M D",
+   "url": "https://youtu.be/Dw0e18ZuK80"
+  },
+  "HG35": {
+   "title": "Dr. K Explains: The Science of Mommy/Daddy Issues",
+   "url": "https://youtu.be/mCLUAWC_a8c"
+  },
+  "HG36": {
+   "title": "How Every Mental Disorder ACTUALLY Affects Your Relationship",
+   "url": "https://youtu.be/fVvql_P5WlM"
+  },
+  "HG37": {
+   "title": "Misattributing Everything to ADHD",
+   "url": "https://youtu.be/8DKdm0StG74"
+  },
+  "HG38": {
+   "title": "When Depression Becomes an Excuse",
+   "url": "https://youtu.be/a1l2wT_71VY"
+  },
+  "HG39": {
+   "title": "Why Winning Arguments in Relationships Always Fails",
+   "url": "https://youtu.be/FsAx47ygpLw"
+  },
+  "HG40": {
+   "title": "The Challenge of Dating Someone with Bipolar",
+   "url": "https://youtu.be/aMw9wQRCwJY"
+  },
+  "HG41": {
+   "title": "Why Some People Have No Inner Voice (Jason From GTA 6)",
+   "url": "https://youtu.be/_Hy65TXf7rI"
+  },
+  "HG42": {
+   "title": "Is GTA VI Cheating? A Psychiatrist Weighs In",
+   "url": "https://youtu.be/vA32H456fzk"
+  },
+  "HG43": {
+   "title": "Is Love Island or GTA 6 Worse For Your Relationship?",
+   "url": "https://youtu.be/71Dg5o9Vak4"
+  },
+  "HG44": {
+   "title": "Psychiatrist Reacts To A GTA VI Gambling Addiction",
+   "url": "https://youtu.be/H232Le8C8bw"
+  },
+  "HG45": {
+   "title": "Can Your Stress Response Override Guilt?",
+   "url": "https://youtu.be/mzBCEAKzg90"
+  },
+  "HG46": {
+   "title": "Why Psychopathy Gets Missed In Women (Lucia From GTA6)",
+   "url": "https://youtu.be/n12o7dL2TAA"
+  },
+  "HG47": {
+   "title": "How Does GTA VI Improve Relationships?",
+   "url": "https://youtu.be/eXnuGrMnVEw"
+  },
+  "HG48": {
+   "title": "Why Do Some People Snap Over Something Small",
+   "url": "https://youtu.be/7Dj6ASpco08"
+  },
+  "HG49": {
+   "title": "How Childhood Trauma Accelerates Aging",
+   "url": "https://youtu.be/VUpmJo-PLe4"
+  },
+  "HG50": {
+   "title": "What Your ADHD Treatment Is Missing",
+   "url": "https://youtu.be/9E7XJieovDM"
+  },
+  "NR01": {
+   "title": "How to Get Rich",
+   "url": "https://nav.al/rich"
+  },
+  "NR02": {
+   "title": "How to Angel Invest, Part 1",
+   "url": "https://nav.al/angel-1"
+  },
+  "NR03": {
+   "title": "How to Angel Invest, Part 2",
+   "url": "https://nav.al/angel-2"
+  },
+  "NR04": {
+   "title": "Happiness",
+   "url": "https://nav.al/happiness"
+  },
+  "NR05": {
+   "title": "In the Arena",
+   "url": "https://nav.al/in-the-arena"
+  },
+  "NR06": {
+   "title": "Curate People",
+   "url": "https://nav.al/curate-people"
+  },
+  "NR07": {
+   "title": "Hiring a Podcast Editor and Personal Chief of Staff",
+   "url": "https://nav.al/hiring"
+  },
+  "NR08": {
+   "title": "Finding Time to Invest in Yourself",
+   "url": "https://nav.al/finding-time"
+  },
+  "NR09": {
+   "title": "The AI Industrial Revolution",
+   "url": "https://nav.al/industrial"
+  },
+  "NR10": {
+   "title": "The Regulatory Frontier",
+   "url": "https://nav.al/regulatory"
+  },
+  "NR11": {
+   "title": "Vibe Coding Hardware",
+   "url": "https://nav.al/hardware"
+  },
+  "NR12": {
+   "title": "Waste Tokens, Save Time",
+   "url": "https://nav.al/tokens"
+  },
+  "NR13": {
+   "title": "Sell the Truth",
+   "url": "https://nav.al/sell"
+  },
+  "NR14": {
+   "title": "‘Nothing Ever Happens’ Is Over",
+   "url": "https://nav.al/over"
+  },
+  "NR15": {
+   "title": "A Return to Code",
+   "url": "https://nav.al/code"
+  },
+  "NR16": {
+   "title": "A Motorcycle for the Mind",
+   "url": "https://nav.al/ai"
+  },
+  "NR17": {
+   "title": "The Box",
+   "url": "https://nav.al/the-box"
+  },
+  "NR18": {
+   "title": "Kapil Gupta: Conquering the Mind",
+   "url": "https://nav.al/kapil"
+  },
+  "NR19": {
+   "title": "Matt Ridley: How Innovation Works, Part 1",
+   "url": "https://nav.al/matt-ridley"
+  },
+  "NR20": {
+   "title": "Matt Ridley: How Innovation Works, Part 2",
+   "url": "https://nav.al/matt-ridley-2"
+  },
+  "NR21": {
+   "title": "The Beginning of Infinity, Part 1",
+   "url": "https://nav.al/infinity"
+  },
+  "NR22": {
+   "title": "Build a Team that Ships",
+   "url": "https://nav.al/build-a-team-that-ships"
+  },
+  "NR23": {
+   "title": "Why You Can't Hire",
+   "url": "https://nav.al/why-you-cant-hire"
+  },
+  "NR24": {
+   "title": "A Venture SLA",
+   "url": "https://nav.al/a-venture-sla"
+  },
+  "NR25": {
+   "title": "The returns to entrepreneurship",
+   "url": "https://nav.al/the-returns-to-entrepreneurship"
+  },
+  "NR26": {
+   "title": "Why (Private) Investors are Herd Animals",
+   "url": "https://nav.al/why-private-investors-are-herd-animals"
+  },
+  "NR27": {
+   "title": "Who has time for meetings?",
+   "url": "https://nav.al/who-has-time-for-meetings"
+  },
+  "NR28": {
+   "title": "The Unbundling of the Venture Capital Industry",
+   "url": "https://nav.al/the-unbundling-of-the-venture-capital-industry"
+  },
+  "NR29": {
+   "title": "Funding Markets Develop in Reverse",
+   "url": "https://nav.al/funding-markets-develop-in-reverse"
+  },
+  "NR30": {
+   "title": "Why You Need to be in Silicon Valley",
+   "url": "https://nav.al/why-you-need-to-be-in-silicon-valley"
+  },
+  "NR31": {
+   "title": "Y Combinator vs. Graduate School",
+   "url": "https://nav.al/y-combinator-vs-graduate-school"
+  },
+  "NR32": {
+   "title": "The Aging Entrepreneur",
+   "url": "https://nav.al/the-aging-entrepreneur"
+  },
+  "NR33": {
+   "title": "Life Formulas I",
+   "url": "https://nav.al/life-formulas-i"
+  },
+  "NR34": {
+   "title": "The 80-hour Myth",
+   "url": "https://nav.al/the-80-hour-myth"
+  },
+  "NR35": {
+   "title": "Unquantifiable Risk",
+   "url": "https://nav.al/unquantifiable-risk"
+  },
+  "NR36": {
+   "title": "Users bring you traffic",
+   "url": "https://nav.al/users-bring-you-traffic"
+  },
+  "HU21": {
+   "title": "Leverage Dopamine to Overcome Procrastination & Optimize Effort",
+   "url": "https://youtu.be/K-TW2Chpz4k"
+  },
+  "HU22": {
+   "title": "How to Enhance Performance & Learning by Applying a Growth Mindset",
+   "url": "https://youtu.be/aQDOU3hPci0"
+  },
+  "HU23": {
+   "title": "Science-Based Mental Training & Visualization for Improved Learning",
+   "url": "https://youtu.be/0RYyQRQFgFk"
+  },
+  "HU24": {
+   "title": "How to Overcome Inner Resistance | Steven Pressfield",
+   "url": "https://youtu.be/cpKsogGdem4"
+  },
+  "HU25": {
+   "title": "How to Set & Achieve Massive Goals | Alex Honnold",
+   "url": "https://youtu.be/4TsOnsPDKKY"
+  },
+  "HU26": {
+   "title": "How Risk Taking, Innovation & Artificial Intelligence Transform Human Experience | Marc Andreessen",
+   "url": "https://youtu.be/yixIc1Ai6jM"
+  },
+  "HU27": {
+   "title": "How to Shape Your Identity & Goals | Dr. Maya Shankar",
+   "url": "https://youtu.be/X8Hw8zeCDTA"
+  }
+ },
+ "disclose": {
+  "naval-ravikant|advisor": "Naval is an investor and AngelList's founder, and argues mostly from people who succeeded.",
+  "andrew-huberman|guest:Marc Andreessen": "Andreessen is a venture investor with a stake in technology and AI, and argues mostly from winners.",
+  "andrew-huberman|guest:Beth Shapiro": "Shapiro is an executive of the company she describes; her setting is species conservation.",
+  "andrew-huberman|guest:Alex Honnold": "Honnold's setting is climbing, told after success.",
+  "andrew-huberman|guest:Tony Hawk": "Hawk's setting is skateboarding, told after success.",
+  "andrew-huberman|guest:Steven Pressfield": "Pressfield's setting is writing, told after success.",
+  "healthygamergg|advisor": "Dr. K is a clinician who sells courses and coaching; business use of his ideas is our extension."
+ }
+}

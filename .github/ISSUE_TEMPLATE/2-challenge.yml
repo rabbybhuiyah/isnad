@@ -1,0 +1,28 @@
+name: Challenge a record
+description: A claim is misread, stretched or missing a limit
+title: "[challenge] "
+body:
+  - type: textarea
+    id: id
+    attributes:
+      label: "Record id, such as NR-E028"
+    validations:
+      required: true
+  - type: textarea
+    id: wrong
+    attributes:
+      label: "What is wrong with it?"
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: "What supports your view?"
+    validations:
+      required: true
+  - type: textarea
+    id: change
+    attributes:
+      label: "What would change your mind?"
+    validations:
+      required: false

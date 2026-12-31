@@ -1,0 +1,22 @@
+name: Report a result
+description: What happened after a real decision
+title: "[result] "
+body:
+  - type: textarea
+    id: q
+    attributes:
+      label: "What did you decide, and when? This is public, so leave out private details."
+    validations:
+      required: true
+  - type: textarea
+    id: did
+    attributes:
+      label: "Did you follow the board?"
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: "What happened?"
+    validations:
+      required: true
