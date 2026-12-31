@@ -25,4 +25,7 @@ Records live in `board/references/advisors/<name>/evidence.jsonl`, one per line.
 - Criticise claims, not people. Never diagnose anyone.
 - No religious rulings, and nothing about private individuals.
 
+## Licence of your contribution
+By contributing, you agree that your code is shared under [Apache 2.0](LICENSE) and everything else under [CC BY-SA 4.0](LICENSE-CONTENT). Only send work you have the right to share.
+
 Run `python isnad.py check` before you send a pull request.

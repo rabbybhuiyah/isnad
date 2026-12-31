@@ -52,6 +52,14 @@ You don't need a degree or a title. Read [CONTRIBUTING.md](CONTRIBUTING.md), the
 
 Good first challenge: name one piece of famous advice you think is wrong, and say what evidence would change your mind.
 
+## Licence
+- **Code** (`isnad.py`, `board/scripts/`, `site/index.html`): [Apache 2.0](LICENSE).
+- **Everything else**, including the evidence records, `site/records.json`, the board's rules and the guides: [CC BY-SA 4.0](LICENSE-CONTENT). You can share and adapt it, including commercially, if you credit Isnad, link the licence, note your changes and share your version under the same licence.
+
+Suggested credit: "Isnad contributors, github.com/rabbybhuiyah/isnad, CC BY-SA 4.0".
+
+These licences cover this project's own words and code. The original talks, essays and videos belong to their owners, and nothing here licenses them.
+
 ## Credits
 Started by [Rabby Bhuiyan](https://rabbybhn.tech). Built with Claude, which did much of the evidence extraction and all of the grading so far.
 
